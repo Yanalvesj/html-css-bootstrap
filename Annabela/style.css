@@ -1,0 +1,60 @@
+body {
+    background-color: #E2E2CB;
+    font: 16px Arial, Helvetica, sans-serif;
+}
+
+#principal {
+    width: 1500px;
+}
+
+#menu {
+    background-color: #c5c5b2;
+    padding: 15px;
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    border-radius: 50%;
+}
+
+#conteudo {
+    background-color: #e8e8d9;
+    padding: 30px;
+}
+
+.centralizar {
+    text-align: center;
+}
+
+a {
+    color: #4b566a;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px;
+}
+
+h1 {
+    color: #828271;
+
+
+}
+
+.moldura {
+    border: 15px solid #828271;
+}
+
+.contatos {
+    align-items: right;
+}
+
+#fundo {
+    background-image: url(imagens/fundo.png);
+    text-align: center;
+    position: relative;
+    top: 90px;
+    right: 110px ;
+    padding: center;
+
+}
+
+
+    
