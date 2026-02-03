@@ -42,7 +42,7 @@ nav.navbar-transparente {
     text-align: center;
 }
 
-
+/*formatação de textos */
 h1 {
     font-weight: 900;
     letter-spacing:  -0.05em;
@@ -61,6 +61,7 @@ h3{
     letter-spacing: -0.04em;
 }
 
+/*Formatação de botões*/
 
 .btn-custom {
     color: white;
@@ -123,6 +124,7 @@ h3{
     -ms-transform: rotate(30deg);
     -webkit-transform: rotate(30deg);
 }
+/*cabeçalho*/
 
 footer {
     background: black;
