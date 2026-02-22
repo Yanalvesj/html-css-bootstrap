@@ -155,3 +155,7 @@ footer ul li {
     float: right;
     margin: 0 5px;
 }
+
+body {
+    text-decoration: none;
+}
